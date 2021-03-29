@@ -16,8 +16,8 @@
 3. Browse **Bonus**
 >1. By tag, by date, etc.
 4. Profile (drop down) **MVP**
-> 1. sign out
-> 2. edit profile: Bio, favorite genres, names, image, screen Name, update login credentials 
+> 1. Sign Out
+> 2. Edit Profile: Bio, favorite genres, names, image, screen Name, update login credentials 
 > 3. Reviews: allows user to view, edit, and delete their reviews which are associated to each book's id
 
 ## Books **<MVP>**
