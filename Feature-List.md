@@ -17,3 +17,4 @@
 4. Profile (drop down)
 > 1. sign out
 > 2. edit profile: Bio, favorite genres, names, image, screenName
+> 3. Reviews: allows user to view, edit, and delete their reviews which are associated to each book's id
