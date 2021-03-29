@@ -6,7 +6,11 @@
 > 2. tables have links for each book to redirect user to '/book/id' to post reviews & comments, or to remove the book from their list
 
 ## Homepage
-1. Search bar
-2. Browse 
+1. display most recent or most popular books
+2. link to take user to their bookshelf
+
+## Nav Bar
+1. home
+2. my books
+3. Browse 
 >1. By tag, by date, etc.
-3. display most recent or most popular books
