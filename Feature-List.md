@@ -1,6 +1,6 @@
 # Feature List
 
-## User Bookshelf
+## User Bookshelf **MVP**
 1. Displays a table that shows Currently reading, Finished reading, and Want to read lists. There is a clickable link that redirects the user to '/userId/bookshelf' from the homepage.
 > 1. Provide a link for each reading list that redirects to '/currently-reading/' which displays a table of all books that the user is currently reading.
 > 2. Tables will have links for each book to redirect user to '/book/id' to post reviews & comments, or to remove the book from their list
@@ -10,11 +10,17 @@
 2. link to take user to their bookshelf
 
 ## Nav Bar
-1. home link
-2. my books link
-3. Browse 
+1. Home link
+2. My Books link
+3. Browse **Bonus**
 >1. By tag, by date, etc.
-4. Profile (drop down)
+4. Profile (drop down) **MVP**
 > 1. sign out
-> 2. edit profile: Bio, favorite genres, names, image, screenName
-> 3. **MVP** Reviews: allows user to view, edit, and delete their reviews which are associated to each book's id
+> 2. edit profile: Bio, favorite genres, names, image, screen Name, update login credentials 
+> 3. Reviews: allows user to view, edit, and delete their reviews which are associated to each book's id
+
+##Books **MVP**
+1. Display information on the book: date published, author, average reviews, number of reviews
+>1. Review: 
+>>1. Users can update/delete their own review comment.
+>>2. Users can like reviews and post child comments under other reviews.
