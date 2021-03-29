@@ -3,8 +3,8 @@
 ## User Bookshelf **MVP**
 1. Displays three links: Currently Reading, Want to Read, Finished Reading.
 > 1. Each link redirects to a page which displays the respective books.
-
-
+2. Users can add new category to their bookshelf.
+3. Users can delete a category under their bookshelf.
 
 
 ## Nav Bar
