@@ -3,7 +3,7 @@
 ## User Bookshelf
 1. Displays a table that shows Currently reading, Finished reading, and Want to read lists. There is a clickable link that redirects the user to '/userId/bookshelf' from the homepage.
 > 1. Provide a link for each reading list that redirects to '/currently-reading/' which displays a table of all books that the user is currently reading.
-> 2. tables have links for each book to redirect user to '/book/id' to post reviews & comments, or to remove the book from their list
+> 2. Tables will have links for each book to redirect user to '/book/id' to post reviews & comments, or to remove the book from their list
 
 ## Homepage
 1. display most recent or most popular books
