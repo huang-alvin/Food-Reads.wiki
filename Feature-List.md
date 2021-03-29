@@ -6,8 +6,9 @@
 > 2. tables have links for each book to redirect user to '/book/id' to post reviews & comments, or to remove the book from their list
 
 ## Homepage
-1. search bar
-2. browse 
+1. Search bar
+2. Browse 
+>1. By tag, by date, etc.
 3. Profile
 >1. user can add image
 >2. Bio
