@@ -11,7 +11,7 @@
 ## Nav Bar
 1. Home link
 2. My Books link
-3. Browse **Bonus**
+3. Browse **BONUS**
 >1. By tag, by date, etc.
 4. Profile (drop down) **MVP**
 > 1. Sign Out
