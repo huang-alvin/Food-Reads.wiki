@@ -3,10 +3,8 @@
 ## User Bookshelf **MVP**
 1. Displays three links: Currently Reading, Want to Read, Finished Reading.
 > 1. Each link redirects to a page which displays the respective books.
-> 2. Clicking on a listed book redirects the user to that book page: From there the user can
-* Post Reviews & Comments
-* Remove book from bookshelf
-* Change book status
+
+
 
 
 ## Nav Bar
@@ -21,7 +19,7 @@
 
 ## Books **MVP**
 1. Display information on the book: date published, author, average reviews, number of reviews
->1. Review: **MVP**
->>1. Users can update/delete their own review comment.
->>2. Users can like reviews and post child comments under other reviews.
-2. Users can update their read status on the book.
+2.. Review: 
+>1. Users can update/delete their own review comment.
+>2. Users can like reviews and post child comments under other reviews.
+3. Users can update their read status on the book.
