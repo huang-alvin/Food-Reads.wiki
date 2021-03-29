@@ -25,3 +25,4 @@
 >1. Review: **MVP**
 >>1. Users can update/delete their own review comment.
 >>2. Users can like reviews and post child comments under other reviews.
+2. Users can update their read status on the book.
