@@ -6,6 +6,7 @@
 2. Users can add new category to their bookshelf.
 3. Users can delete a category under their bookshelf.
 4. Users can remove books from their bookshelf.
+5. Users can redirect themselves to the book route by clicking on the book
 
 
 ## Nav Bar
