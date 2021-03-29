@@ -3,7 +3,7 @@
 ## User Bookshelf **MVP**
 1. Displays three links: Currently Reading, Want to Read, Finished Reading.
 > 1. Each link redirects to a page which displays the respective books.
-> 2. Clicking on a listed book redirects the user to that book page: 
+> 2. Clicking on a listed book redirects the user to that book page: From there the user can
 * Post Reviews & Comments
 * Remove book from bookshelf
 * Change book status
