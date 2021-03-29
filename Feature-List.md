@@ -3,8 +3,8 @@
 ## User Bookshelf **MVP**
 1. Displays three links: Currently Reading, Want to Read, Finished Reading.
 > 1. Each link redirects to a page which displays the respective books.
-** listed books are clickable
-> 2. Tables will have links for each book to redirect user to '/book/id' to post reviews & comments, or to remove the book from their list
+> 2. Clicking on a listed book redirects the user to that book page to post reviews & comments, or to remove the book from their list
+>* Post Reviews & Comments
 > 3. Clicking on a book redirects user to /books/id, allowing user to update their read status on that book. **<MVP>**
 
 ## Nav Bar
