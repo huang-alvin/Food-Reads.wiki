@@ -23,5 +23,6 @@
 2. Review: 
 >1. Users can update/delete their own review comment.
 >2. Users can like reviews and post child comments under other reviews.
+>3. Users can update/post rating on the book.
 3. Users can update their read status on the book.
 4. Users can remove the book from their bookshelf.
