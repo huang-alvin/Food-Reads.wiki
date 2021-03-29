@@ -1,4 +1,5 @@
 # Feature List
 
-##Bookshelf
-1. allow user to access tables that show Currently reading, finished reading, and want to read
+## Bookshelf
+1. display a table that show Currently reading, finished reading, and want to read
+> dd
