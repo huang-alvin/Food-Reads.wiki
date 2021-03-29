@@ -9,7 +9,4 @@
 1. Search bar
 2. Browse 
 >1. By tag, by date, etc.
-3. Profile
->1. user can add image
->2. Bio
->3. update credentials
+3. display most recent or most popular books
