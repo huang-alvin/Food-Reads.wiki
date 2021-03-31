@@ -35,11 +35,12 @@
 ## Reviews
 1. Display reviews & comments for each book
 2. From the book page allow users to
-> 1. view
-> 2. edit
-> 3. delete
-> 4. post
-> reviews & comments for that book
+> 1. view,
+> 2. edit,
+> 3. delete,
+> 4. post,
+> 5. like:
+> 6. reviews & comments for that book
 3. Allow users to access all of their reviews & comments from their profile page to:
 > 1. view
 > 2. edit
