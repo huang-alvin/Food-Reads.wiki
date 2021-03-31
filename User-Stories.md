@@ -63,6 +63,7 @@
     * I would like to be able to change my password, username, email
   * When changing password/email:
     * I would like some form of validation to make sure I am the correct user to ensure security.
+  * I would like to be able to save my changes by clicking on a button.
 # Profile
 * As a logged in user, I would like to be able to easily access my profile.
   * When viewing the profile:
@@ -79,7 +80,17 @@
         * I would like to be redirected to the edit profile section
 # Edit Profile
  * As a logged in user, I would like to be able to easily access edit profile.
-   
+   * I would like to be able to edit:
+      * First Name
+      * Middle Name
+      * Last Name
+      * Username
+      * Gender
+      * My website
+      * My interests
+      * What kind of books I like
+      * About me
+    * I would like to be able to save my changes in the form of a button.
 
 
 
