@@ -23,7 +23,7 @@
 
 ## Books 
 
-1. Display information on the book: date published, author, average reviews, number of reviews
+1. Display information on the book: date published, author, average reviews, number of reviews, short summary, and title
 2. Review: 
 >1. Users can update/delete their own review comment.
 >2. Users can like reviews and post child comments under other reviews.
