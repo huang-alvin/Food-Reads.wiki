@@ -7,9 +7,9 @@ email | varchar | not null, unique
 hashed password | varchar | not null
 created-at|datetime | not null
 updated-at | datetime| not null
-*hasMany Reviews
-*hasMany Comments
-*hasOne Bookshelf
+* hasMany Reviews
+* hasMany Comments
+* hasOne Bookshelf
 
 
 
@@ -32,7 +32,7 @@ status|varchar|not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Bookshelves
-*manyToMany Books
+* manyToMany Books
 
 
 ## Books
@@ -46,7 +46,7 @@ pages|integer|not null
 date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
-*ManytoMany with Shelves
+* ManytoMany with Shelves
 
 ## Review
 column name | data type | constraints
