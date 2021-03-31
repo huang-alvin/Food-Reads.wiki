@@ -14,6 +14,7 @@ updated-at | datetime| not null
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
+status|varchar|not null
 userId|integer|not null, Foreign Key
 bookId| integer| not null, Foreign Key
 created-at|datetime | not null
