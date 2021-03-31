@@ -36,6 +36,8 @@
   * When I remove a book from one of these statuses:
     * I would like to be able to see the number of books in that status decrease.
     * I would like to no longer see that book in that status when I click on the previously associated status.
+  * When viewing the bookshelf:
+    * I would like to be able to add custom shelves.
 
 # Books
 * As a logged in user, I would like to be able to view books easily.
