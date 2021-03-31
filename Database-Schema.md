@@ -4,7 +4,7 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 username | varchar | not null, unique
 email | varchar | not null, unique
-hashed password | varchar | not null
+hashed-password | varchar | not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * hasMany Reviews
@@ -67,7 +67,7 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
-bookId|integer|not null
+bookId|integer|not null, Foreign Key
 parentCommentId|integer|
 comment | text | not null
 date published | date | not null
