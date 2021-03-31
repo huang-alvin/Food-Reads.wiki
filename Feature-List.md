@@ -31,3 +31,8 @@
 3. Users can update their read status on the book.
 4. Users can remove the book from their bookshelf.
 5. Users can add the book to their bookshelf.
+
+## Reviews
+1. Display reviews & comments for each book
+2. Allow signed in user to post/edit/like comments & reviews from the book page
+3. Allow users to access all of their reviews & comments from their profile page to view/edit/delete
