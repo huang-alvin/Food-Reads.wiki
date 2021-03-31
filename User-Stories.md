@@ -65,7 +65,21 @@
     * I would like some form of validation to make sure I am the correct user to ensure security.
 # Profile
 * As a logged in user, I would like to be able to easily access my profile.
-  
+  * When viewing the profile:
+    * I would like to see:
+      * My profile picture
+      * My name
+      * My details
+      * My bookshelf
+      * My current reading list with three books and information on all of those books
+      * My activity (Shows the most recent books that I have added to my bookshelf)
+      * My Quotes
+      * My comments
+      * Edit profile hyperlink
+        * I would like to be redirected to the edit profile section
+# Edit Profile
+ * As a logged in user, I would like to be able to easily access edit profile.
+   
 
 
 
