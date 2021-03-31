@@ -15,6 +15,7 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
+bookId| integer| not null, Foreign Key
 created-at|datetime | not null
 updated-at | datetime| not null
 
@@ -41,7 +42,7 @@ date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
 
-## Comments
+## Comments (bonus)
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
