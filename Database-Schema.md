@@ -4,9 +4,10 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 username | varchar | not null
 email | varchar | not null, unique
+hashed password | varchar | not null
 created-at|datetime | not null
 updated-at | datetime| not null
-hashed password | varchar | not null
+
 
 
 ## Bookshelves
