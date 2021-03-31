@@ -22,7 +22,50 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page displaying login/sign up information.
     * So that I can easily log out to keep my information secure.
+# Bookshelf
+* As a logged in user, I want to be able to access my bookshelf easily.
+  * When on the home page:
+    * I would like to be able to view my bookshelf without having to be redirected.
+    * I would like the bookshelf to display my read, will read, and currently reading books.
+      * I would like to have hyperlinks that will redirect me to either one of the status of book lists.
+  * When navigated to another page:
+    * I would like to have a way to be redirected to where I can find my Bookshelf.
+  * When I add new books to one of the three statuses:
+    * I would like to be able to see the number of books in that status increase when viewing on the homepage.
+    * I would like to be able to see my newly added book in that status when I click on the hyperlink associated with the status.
+  * When I remove a book from one of these statuses:
+    * I would like to be able to see the number of books in that status decrease.
+    * I would like to no longer see that book in that status when I click on the previously associated status.
 
+# Books
+* As a logged in user, I would like to be able to view books easily.
+  * When on the home page:
+    * I would like to be able to easily access a list of books.
+    * I would like to be able to search for books.
+  * When on another page:
+    * I would like to be able to easily access a list of books.
+    * I would like to be able to search for books.
+  * When viewing a book:
+    * I would like to be able to view the date published, author, average review rating, number of reviews, title, book cover, and short summary
+    * I would like to be able to be able to leave a review.
+      * I would like to be able to leave a short paragraph review.
+      * I would like to be able to leave a number/star review to be averaged.
+      * I would like to be able to "like" a review.
+      * I would like to be able to update/edit my review after I left it.
+      * I would like to be able to delete my review.
+    * I would like to be able to add the book to my bookshelf and assign it one of the three statuses (read, will read, currently reading).
+    * I would like to be able to remove the book from one of my statuses.
+# Account Settings
+* As a logged in user, I would like to be able to easily access my account settings.
+  * When on the homepage:
+    * I would like to be able to access a profile tab that would have a drop down with the option of "Account Settings".
+  * When in Account Settings:
+    * I would like to be able to change my password, username, email
+  * When changing password/email:
+    * I would like some form of validation to make sure I am the correct user to ensure security.
+# Profile
+* As a logged in user, I would like to be able to easily access my profile.
+  
 
 
 
