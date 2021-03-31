@@ -2,7 +2,39 @@
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
-username | string | not null
-email | string | not null
+username | varchar | not null
+email | varchar | not null, unique
 created-at|datetime | not null
 updated-at | datetime| not null
+hashed password | varchar | not null
+
+
+## Bookshelves
+column name | data type | constraints
+-----------|-------------|-----------
+id | integer | not null, Primary Key
+userId|integer|not null, Foreign Key
+created-at|datetime | not null
+updated-at | datetime| not null
+
+## Books
+column name | data type | constraints
+-----------|-------------|-----------
+id | integer | not null, Primary Key
+bookshelfId|integer|not null, Foreign Key
+author|varchar|not null
+publisher|varchar | not null
+date published | date | not null
+created-at|datetime | not null
+updated-at | datetime| not null
+
+## Review
+column name | data type | constraints
+-----------|-------------|-----------
+id | integer | not null, Primary Key
+bookId|integer|not null, Foreign Key
+comment | text | 
+date published | date | not null
+created-at|datetime | not null
+updated-at | datetime| not null
+
