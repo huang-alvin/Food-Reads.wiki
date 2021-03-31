@@ -2,7 +2,7 @@
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
-username | varchar | not null
+username | varchar | not null, unique
 email | varchar | not null, unique
 hashed password | varchar | not null
 created-at|datetime | not null
@@ -46,6 +46,7 @@ updated-at | datetime| not null
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
+bookId|integer|not null
 parentCommentId|integer|
 comment | text | not null
 date published | date | not null
