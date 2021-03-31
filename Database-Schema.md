@@ -42,7 +42,7 @@ pages|integer|not null
 date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
-ManytoMany with Shelves
+*ManytoMany with Shelves
 
 ## Review
 column name | data type | constraints
