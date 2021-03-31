@@ -35,8 +35,18 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 bookId|integer|not null, Foreign Key
+rating|integer|not null
 comment | text | 
 date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
 
+## Comments
+column name | data type | constraints
+-----------|-------------|-----------
+id | integer | not null, Primary Key
+parentCommentId|integer|
+comment | text | not null
+date published | date | not null
+created-at|datetime | not null
+updated-at | datetime| not null
