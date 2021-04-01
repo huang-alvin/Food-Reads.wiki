@@ -34,19 +34,30 @@ updated-at | datetime| not null
 * belongsTo Bookshelves
 * manyToMany Books
 
+## userBooks
+column name | data type | constraints
+-----------|-------------|-----------
+id | integer | not null, Primary Key
+shelfId|integer|not null, Foreign Key
+bookId|integer|not null, Foreign Key
+created-at|datetime | not null
+updated-at | datetime| not null
+* ManytoMany with Shelves
+* belongsTo Books
 
 ## Books
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
-bookshelfId|integer|not null, Foreign Key
 author|varchar|not null
 publisher|varchar | not null
 pages|integer|not null
 date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
-* ManytoMany with Shelves
+* hasMany userBooks
+
+
 
 ## Review
 column name | data type | constraints
