@@ -69,8 +69,6 @@
       * I would like to be able to "like" a review.
       * I would like to be able to update/edit my review after I left it.
       * I would like to be able to delete my review.
-    * I would like to be able to add the book to my bookshelf and assign it one of the three statuses (read, will read, currently reading).
-    * I would like to be able to remove the book from one of my statuses.
 # Account Settings
 * As a logged in user, I would like to be able to easily access my account settings.
   * When on the homepage:
