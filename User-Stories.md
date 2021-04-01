@@ -22,6 +22,17 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page displaying login/sign up information.
     * So that I can easily log out to keep my information secure.
+### Demo User
+* As an unauthorized user
+  * I would like to be able to click a button that will let me demo the website.
+  * When demo user button is clicked:
+    * I would like to be redirected to the homepage of the website with prepopulated information such as:
+      * Bookshelves
+      * Books with multiple statuses
+      * Reviews/comments
+      * Profile information
+    * I would like to be able to navigate the website as if I was an authorized user.
+    * I would like to be able to easily leave the demo.
 # Bookshelf
 * As a logged in user, I want to be able to access my bookshelf easily.
   * When on the home page:
