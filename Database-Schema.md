@@ -41,6 +41,7 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 shelfId|integer|not null, Foreign Key
 bookId|integer|not null, Foreign Key
+userId|integer|not null, Foreign Key
 created-at|datetime | not null
 updated-at | datetime| not null
 * ManytoMany with Shelves
