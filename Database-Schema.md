@@ -9,6 +9,7 @@ created-at|datetime | not null
 updated-at | datetime| not null
 * hasMany Reviews
 * hasMany Comments
+* hasMany userBooks
 * hasOne Bookshelf
 
 
@@ -44,6 +45,7 @@ created-at|datetime | not null
 updated-at | datetime| not null
 * ManytoMany with Shelves
 * belongsTo Books
+* belongsTo Users
 
 ## Books
 column name | data type | constraints
