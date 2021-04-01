@@ -11,44 +11,22 @@ created-at|datetime | not null
 updated-at | datetime| not null
 * hasMany Reviews
 * hasMany Comments
-* hasMany userBooks
-* hasOne Bookshelf
+* hasMany Bookshelves
 
 
-
-## Bookshelf
+## Bookshelves
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
-created-at|datetime | not null
-updated-at | datetime| not null
-* belongsTo Users
-* hasMany Shelves
-
-## Shelves
-column name | data type | constraints
------------|-------------|-----------
-id | integer | not null, Primary Key
-bookshelfId|integer|not null, Foreign Key
+bookId|integer|not null, Foreign Key
 status|varchar|not null
 created-at|datetime | not null
 updated-at | datetime| not null
-* belongsTo Bookshelves
-* hasMany userBooks
-
-## userBooks
-column name | data type | constraints
------------|-------------|-----------
-id | integer | not null, Primary Key
-shelfId|integer|not null, Foreign Key
-bookId|integer|not null, Foreign Key
-userId|integer|not null, Foreign Key
-created-at|datetime | not null
-updated-at | datetime| not null
-* belongsTo Shelves
-* belongsTo Books
 * belongsTo Users
+* hasMany Books
+
+
 
 ## Books
 column name | data type | constraints
@@ -56,11 +34,13 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 author|varchar|not null
 publisher|varchar | not null
+description| text| not null
 pages|integer|not null
 date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * hasMany userBooks
+* manyToMany Bookshelves
 
 
 
@@ -72,13 +52,12 @@ userId|integer|not null, Foreign Key
 bookId|integer|not null, Foreign Key
 rating|integer|not null
 comment | text | 
-date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Users
 * belongsTo Books
 
-## Comments (bonus)
+## Comments (BONUS)
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
