@@ -41,14 +41,17 @@
 
 # Books
 * As a logged in user, I would like to be able to view books easily.
+  * When viewing a book:
+    * I would like to be able to view the date published, author, average review rating, number of reviews, title, book cover, and short summary.
   * When on the home page:
     * I would like to be able to easily access a list of books.
     * I would like to be able to search for books.
   * When on another page:
     * I would like to be able to easily access a list of books.
     * I would like to be able to search for books.
+# Review
+* As a logged in user
   * When viewing a book:
-    * I would like to be able to view the date published, author, average review rating, number of reviews, title, book cover, and short summary
     * I would like to be able to leave a review.
       * I would like to be able to leave a short paragraph review.
       * I would like to be able to leave a number/star review to be averaged.
