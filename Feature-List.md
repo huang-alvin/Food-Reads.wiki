@@ -67,6 +67,9 @@ FoodReads, a goodreads clone, is a website for users to share their favorite coo
 ### Bookshelves
 1. Users can add new category to their bookshelf.
 2. Users can delete a category under their bookshelf.
+## Search
+1. Users can search by book tags, genre, ratings
+
 
 ### Reviews
 1. Users will be able to leave comments on other users reviews
