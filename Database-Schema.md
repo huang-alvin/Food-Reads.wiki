@@ -28,7 +28,6 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 bookshelfId|integer|not null, Foreign Key
-bookId| integer| not null, Foreign Key
 status|varchar|not null
 created-at|datetime | not null
 updated-at | datetime| not null
