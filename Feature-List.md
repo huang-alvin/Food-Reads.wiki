@@ -1,46 +1,66 @@
-# Feature List
+# foodreads MVP Feature List
 
-## User Bookshelf 
+foodreads, a goodreads clone, is a website for users to share their favorite cookbooks, find new books to read, leave reviews and engage in discussion with fellow cookbook aficionados.
+
+
+## 1. New account creation, log in, log out, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in (like creating a Bookshelf or leaving a Review).
+* Logged in users are directed to the home page.
+* Logged out users are directed to a page displaying recently reviewed books.
+
+
+## 2. Hosting on Heroku
+* Website will utilize the Heroku platform for hosting.
+
+## 3. Books 
+
+1. Display information on the book: date published, author, average reviews, number of reviews, short summary, book cover, and title
+2. Review: 
+ > * Users can update/delete their own review comment.
+ > * Users can like reviews and post child comments under other reviews.
+ > * Users can update/post rating on the book.
+3. Users can update their read status on the book.
+4. Users can remove the book from their bookshelf.
+5. Users can add the book to their bookshelf.
+
+## 4. User Bookshelf 
 
 1. Displays three links: Currently Reading, Want to Read, Finished Reading.
-> 1. Each link redirects to a page which displays the respective books.
+> * Each link redirects to a page which displays the respective books.
 2. Users can add new category to their bookshelf.
 3. Users can delete a category under their bookshelf.
 4. Users can remove books from their bookshelf.
 5. Users can redirect themselves to the book route by clicking on the book
 
 
-## Nav Bar
-1. Home link
-2. My Books link
-3. Browse **BONUS**
->1. By tag, by date, etc.
-4. Profile (drop down)
-
-> 1. Sign Out
-> 2. Edit Profile: Bio, favorite genres, names, image, screen Name, update login credentials 
-> 3. Reviews: allows user to view, edit, and delete their reviews which are associated to each book's id
-
-## Books 
-
-1. Display information on the book: date published, author, average reviews, number of reviews, short summary, book cover, and title
-2. Review: 
->1. Users can update/delete their own review comment.
->2. Users can like reviews and post child comments under other reviews.
->3. Users can update/post rating on the book.
-3. Users can update their read status on the book.
-4. Users can remove the book from their bookshelf.
-5. Users can add the book to their bookshelf.
-
-## Reviews
+## 5. Reviews
 1. Display reviews & comments for each book
 2. From the book page allow users to
-> 1. view,
-> 2. edit,
-> 3. delete,
-> 4. post,
-> 5. like: reviews & comments for that book
+> * view,
+> * edit,
+> * delete,
+> * post,
+> * like: reviews & comments for that book
 3. Allow users to access all of their reviews & comments from their profile page to:
-> 1. view
-> 2. edit
-> 3. delete
+> * view
+> * edit
+> * delete
+
+
+## 6. Read Status
+
+
+## 7. Production Readme
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+
+## 8. Bonus Features
+
