@@ -1,6 +1,6 @@
 # Users
 ### Sign Up
-* As an unregistered or unauthorized user, I would like to be able to be able to sign up for the website via a form.
+* As an unregistered or unauthorized user, I would like to be able to sign up for the website via a form.
   * When I'm on the /signup page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
@@ -49,7 +49,7 @@
     * I would like to be able to search for books.
   * When viewing a book:
     * I would like to be able to view the date published, author, average review rating, number of reviews, title, book cover, and short summary
-    * I would like to be able to be able to leave a review.
+    * I would like to be able to leave a review.
       * I would like to be able to leave a short paragraph review.
       * I would like to be able to leave a number/star review to be averaged.
       * I would like to be able to "like" a review.
