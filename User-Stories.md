@@ -54,6 +54,7 @@
 * As a logged in user, I would like to be able to view books easily.
   * When viewing a book:
     * I would like to be able to view the date published, author, average review rating, number of reviews, title, book cover, and short summary.
+    * I would like to be able to add a book to a shelf.
   * When on the home page:
     * I would like to be able to easily access a list of books.
     * I would like to be able to search for books.
