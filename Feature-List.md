@@ -1,4 +1,4 @@
-# foodreads MVP Feature List
+# Foodreads MVP Feature List
 
 foodreads, a goodreads clone, is a website for users to share their favorite cookbooks, find new books to read, leave reviews and engage in discussion with fellow cookbook aficionados.
 
@@ -35,16 +35,16 @@ foodreads, a goodreads clone, is a website for users to share their favorite coo
 
 ## 5. Reviews
 1. Display reviews & comments for each book
-2. From the book page allow users to
-> * view,
-> * edit,
-> * delete,
-> * post,
-> * like: reviews & comments for that book
+2. From the book page allow users to:
+> * View
+> * Edit
+> * Delete
+> * Post
+> * Like: reviews & comments for that book
 3. Allow users to access all of their reviews & comments from their profile page to:
-> * view
-> * edit
-> * delete
+> * View
+> * Edit
+> * Delete
 
 
 ## 6. Read Status
