@@ -29,10 +29,8 @@ foodreads, a goodreads clone, is a website for users to share their favorite coo
 
 1. Displays three links: Currently Reading, Want to Read, Finished Reading.
 > * Each link redirects to a page which displays the respective books.
-2. Users can add new category to their bookshelf.
-3. Users can delete a category under their bookshelf.
-4. Users can remove books from their bookshelf.
-5. Users can redirect themselves to the book route by clicking on the book
+2. Users can remove books from their bookshelf.
+3. Users can redirect themselves to the book route by clicking on the book
 
 
 ## 5. Reviews
@@ -50,6 +48,9 @@ foodreads, a goodreads clone, is a website for users to share their favorite coo
 
 
 ## 6. Read Status
+1. Users will be able to display the read status of books
+> * (have read, reading, want to read)
+
 
 
 ## 7. Production Readme
@@ -63,4 +64,12 @@ foodreads, a goodreads clone, is a website for users to share their favorite coo
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
+### Bookshelves
+1. Users can add new category to their bookshelf.
+2. Users can delete a category under their bookshelf.
+
+### Reviews
+1. Users will be able to leave comments on other users reviews
+
+
 
