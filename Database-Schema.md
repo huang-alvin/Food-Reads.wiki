@@ -23,6 +23,7 @@ created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Users
 * hasMany Shelves
+
 ## Shelves
 column name | data type | constraints
 -----------|-------------|-----------
@@ -32,7 +33,7 @@ status|varchar|not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Bookshelves
-* manyToMany Books
+* hasMany userBooks
 
 ## userBooks
 column name | data type | constraints
@@ -43,7 +44,7 @@ bookId|integer|not null, Foreign Key
 userId|integer|not null, Foreign Key
 created-at|datetime | not null
 updated-at | datetime| not null
-* ManytoMany with Shelves
+* belongsTo Shelves
 * belongsTo Books
 * belongsTo Users
 
