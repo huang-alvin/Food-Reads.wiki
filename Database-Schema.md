@@ -51,7 +51,6 @@ id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
 bookId|integer|not null, Foreign Key
 rating|integer|not null
-comment | text | 
 created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Users
