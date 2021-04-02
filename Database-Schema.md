@@ -19,14 +19,21 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
-bookId|integer|not null, Foreign Key
+shelfId|integer|not null, Foreign Key
 status|varchar|not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Users
-* hasMany Books
+* hasMany Shelves
 
-
+## Shelves
+column name | data type | constraints
+-----------|-------------|-----------
+id | integer | not null, Primary Key
+bookId| integer| not null, Foreign Key
+bookshelfId|integer| not null, Foreign Key
+* belongsTo Books
+* belongsTo Bookshelves
 
 ## Books
 column name | data type | constraints
@@ -39,7 +46,7 @@ pages|integer|not null
 date published | date | not null
 created-at|datetime | not null
 updated-at | datetime| not null
-* hasMany userBooks
+* hasMany shelves
 * manyToMany Bookshelves
 
 
