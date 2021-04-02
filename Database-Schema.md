@@ -20,7 +20,6 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
 shelfId|integer|not null, Foreign Key
-status|varchar|not null
 created-at|datetime | not null
 updated-at | datetime| not null
 * belongsTo Users
@@ -32,6 +31,7 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 bookId| integer| not null, Foreign Key
 bookshelfId|integer| not null, Foreign Key
+status|varchar|not null
 * belongsTo Books
 * belongsTo Bookshelves
 
