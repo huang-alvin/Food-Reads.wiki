@@ -4,14 +4,13 @@
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
-username | varchar | not null, unique
+name | varchar | not null, unique
 email | varchar | not null, unique
 hashed-password | varchar | not null
-created-at|datetime | not null
-updated-at | datetime| not null
+
 * hasMany Reviews
 * hasMany Comments
-* hasMany Bookshelves
+
 
 
 ## Bookshelves
@@ -19,11 +18,10 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
-shelfId|integer|not null, Foreign Key
-created-at|datetime | not null
-updated-at | datetime| not null
+status| text | not null
+
 * belongsTo Users
-* hasMany Shelves
+* belongsToMany Books through Shelves
 
 ## Shelves
 column name | data type | constraints
@@ -31,23 +29,24 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 bookId| integer| not null, Foreign Key
 bookshelfId|integer| not null, Foreign Key
-status|varchar|not null
-* belongsTo Books
+* hasMany Books
 * belongsTo Bookshelves
 
 ## Books
 column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
+name|varchar| not null
 author|varchar|not null
 publisher|varchar | not null
 description| text| not null
 pages|integer|not null
+description| text | not null
 date published | date | not null
-created-at|datetime | not null
-updated-at | datetime| not null
-* hasMany shelves
-* manyToMany Bookshelves
+
+* belongsToMany Bookshelves
+* hasMany Reviews
+* hasMany Comments
 
 
 
@@ -58,8 +57,7 @@ id | integer | not null, Primary Key
 userId|integer|not null, Foreign Key
 bookId|integer|not null, Foreign Key
 rating|integer|not null
-created-at|datetime | not null
-updated-at | datetime| not null
+
 * belongsTo Users
 * belongsTo Books
 
@@ -72,7 +70,6 @@ bookId|integer|not null, Foreign Key
 parentCommentId|integer|
 comment | text | not null
 date published | date | not null
-created-at|datetime | not null
-updated-at | datetime| not null
+
 * belongsTo Users
 * belongsTo Books
