@@ -4,11 +4,15 @@
 Displays splash page with a login and sign-up form at the top.
 * GET /
 * POST /
+  * Posts the new user information if they choose to sign-up
+  * Posts the demo user information if they choose to use the demo user instead
+  * Verifies the login credentials if they choose to login
 
 ## '/login'
 This page displays a login form
 * GET /login
 * POST /login
+  * Verifies the login credentials 
 
 ## '/sign-up'
 This page displays a sign-up form
