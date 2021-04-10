@@ -1,10 +1,8 @@
 # Welcome to the Food-Reads wiki!
 
-This example will be based off of [Goodreads].
+This example will be based off of [Goodreads](goodreads.com).
 
-Bluebird, a [Twitter] clone, is a social media application that allows users to
-publicly share short snippets of text that can be viewed and liked by other
-users.
+Food Reads is a web app that connects food lovers by allowing them to review cook books.
 
 ## [Feature List]
 
@@ -29,7 +27,7 @@ Routes that return an HTML page that the user can interact with
 
 [Twitter]: https://twitter.com/
 
-[Feature List]: ./MVP-Feature-List
+[Feature List]: ./Feature-List
 
 [User Stories and Acceptance Criteria]: ./user-stories
 
