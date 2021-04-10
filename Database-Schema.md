@@ -1,4 +1,4 @@
-![image of schema](https://github.com/huang-alvin/Food-Reads/blob/main/resources/schema-final-no-bonus.png)
+![image of schema](https://github.com/huang-alvin/Food-Reads/blob/main/resources/schema-finalized.png)
 
 ## Users
 column name | data type | constraints
