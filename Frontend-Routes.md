@@ -23,6 +23,7 @@ This page displays a sign-up form
 ## '/home'
 This page displays a homepage
 * GET /home
+  * Displays the user's bookshelf as well as some new books.
 
 # '/bookshelf'
 This page displays a list of shelves as well as all books in those shelves
