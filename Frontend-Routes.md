@@ -35,7 +35,7 @@ This is the list of all the shelves in a bookshelf with the capability of deleti
 * GET /bookshelf/shelves
 * POST /bookshelf/shelves
 
-# '/bookshelf/delete/shelf/74'
+# '/bookshelf/delete/shelf/:id(\\d+)'
 This is a confirmation page for deleting a bookshelf
 * GET /bookshelf/delete/shelf/74
 * POST /bookshelf/delete/shelf/74
