@@ -8,8 +8,9 @@ name | varchar | not null, unique
 email | varchar | not null, unique
 hashed-password | varchar | not null
 
-* hasMany Reviews
-* hasMany Comments
+* hasMany Review
+* hasMany Comment
+* hasMany Bookshelf
 
 
 
@@ -29,7 +30,6 @@ column name | data type | constraints
 id | integer | not null, Primary Key
 bookId| integer| not null, Foreign Key
 bookshelfId|integer| not null, Foreign Key
-* hasMany Books
 * belongsTo Bookshelves
 
 ## Books
@@ -37,6 +37,7 @@ column name | data type | constraints
 -----------|-------------|-----------
 id | integer | not null, Primary Key
 name|varchar| not null
+cover|text|not null
 author|varchar|not null
 publisher|varchar | not null
 description| text| not null
@@ -44,7 +45,7 @@ pages|integer|not null
 description| text | not null
 date published | date | not null
 
-* belongsToMany Bookshelves
+* belongsToMany Bookshelves through Shelf
 * hasMany Reviews
 * hasMany Comments
 
@@ -69,7 +70,6 @@ userId|integer|not null, Foreign Key
 bookId|integer|not null, Foreign Key
 parentCommentId|integer|
 comment | text | not null
-date published | date | not null
 
 * belongsTo Users
 * belongsTo Books
